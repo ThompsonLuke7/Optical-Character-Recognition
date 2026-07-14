@@ -1,0 +1,242 @@
+{
+  "documents_expected": 10,
+  "documents_scored": 10,
+  "extractors": {
+    "heuristic": 10
+  },
+  "ocr": {
+    "word_precision": 0.7321895980637352,
+    "word_recall": 0.7035918098873304,
+    "word_f1": 0.7171034248242714,
+    "cer": 0.29100538143584276
+  },
+  "field_accuracy": {
+    "vendor": 0.4,
+    "date": 0.7,
+    "total": 0.6
+  },
+  "item_precision": 0.0,
+  "item_recall": 0.0,
+  "failure_counts": {
+    "low_ocr_confidence": 3,
+    "high_character_error_rate": 6,
+    "missed_line_items": 10,
+    "incorrect_vendor": 6,
+    "incorrect_total": 4,
+    "incorrect_date": 3
+  },
+  "documents": [
+    {
+      "document_id": "X00016469612",
+      "ocr": {
+        "word_precision": 0.5154639175257731,
+        "word_recall": 0.5208333333333334,
+        "word_f1": 0.5181347150259067,
+        "cer": 0.37938144329896906
+      },
+      "fields": {
+        "vendor": true,
+        "date": true,
+        "total": true
+      },
+      "item_precision": 0.0,
+      "item_recall": 0.0,
+      "failures": [
+        "low_ocr_confidence",
+        "high_character_error_rate",
+        "missed_line_items"
+      ]
+    },
+    {
+      "document_id": "X00016469619",
+      "ocr": {
+        "word_precision": 0.8571428571428571,
+        "word_recall": 0.768,
+        "word_f1": 0.810126582278481,
+        "cer": 0.39766081871345027
+      },
+      "fields": {
+        "vendor": false,
+        "date": true,
+        "total": false
+      },
+      "item_precision": 0.0,
+      "item_recall": 0.0,
+      "failures": [
+        "high_character_error_rate",
+        "incorrect_vendor",
+        "incorrect_total",
+        "missed_line_items"
+      ]
+    },
+    {
+      "document_id": "X00016469620",
+      "ocr": {
+        "word_precision": 0.8450704225352113,
+        "word_recall": 0.8108108108108109,
+        "word_f1": 0.8275862068965518,
+        "cer": 0.1839557399723375
+      },
+      "fields": {
+        "vendor": false,
+        "date": true,
+        "total": true
+      },
+      "item_precision": 0.0,
+      "item_recall": 0.0,
+      "failures": [
+        "incorrect_vendor",
+        "missed_line_items"
+      ]
+    },
+    {
+      "document_id": "X00016469622",
+      "ocr": {
+        "word_precision": 0.5233644859813084,
+        "word_recall": 0.4827586206896552,
+        "word_f1": 0.5022421524663677,
+        "cer": 0.3339041095890411
+      },
+      "fields": {
+        "vendor": true,
+        "date": false,
+        "total": false
+      },
+      "item_precision": 0.0,
+      "item_recall": 0.0,
+      "failures": [
+        "low_ocr_confidence",
+        "high_character_error_rate",
+        "incorrect_date",
+        "incorrect_total",
+        "missed_line_items"
+      ]
+    },
+    {
+      "document_id": "X00016469623",
+      "ocr": {
+        "word_precision": 0.40145985401459855,
+        "word_recall": 0.3374233128834356,
+        "word_f1": 0.36666666666666664,
+        "cer": 0.3713927227101631
+      },
+      "fields": {
+        "vendor": false,
+        "date": false,
+        "total": false
+      },
+      "item_precision": 0.0,
+      "item_recall": 0.0,
+      "failures": [
+        "low_ocr_confidence",
+        "high_character_error_rate",
+        "incorrect_vendor",
+        "incorrect_date",
+        "incorrect_total",
+        "missed_line_items"
+      ]
+    },
+    {
+      "document_id": "X00016469669",
+      "ocr": {
+        "word_precision": 0.8108108108108109,
+        "word_recall": 0.821917808219178,
+        "word_f1": 0.8163265306122449,
+        "cer": 0.3048128342245989
+      },
+      "fields": {
+        "vendor": false,
+        "date": true,
+        "total": true
+      },
+      "item_precision": 0.0,
+      "item_recall": 0.0,
+      "failures": [
+        "high_character_error_rate",
+        "incorrect_vendor",
+        "missed_line_items"
+      ]
+    },
+    {
+      "document_id": "X00016469672",
+      "ocr": {
+        "word_precision": 0.8977272727272727,
+        "word_recall": 0.8449197860962567,
+        "word_f1": 0.8705234159779615,
+        "cer": 0.3318777292576419
+      },
+      "fields": {
+        "vendor": true,
+        "date": true,
+        "total": true
+      },
+      "item_precision": 0.0,
+      "item_recall": 0.0,
+      "failures": [
+        "high_character_error_rate",
+        "missed_line_items"
+      ]
+    },
+    {
+      "document_id": "X00016469676",
+      "ocr": {
+        "word_precision": 0.896551724137931,
+        "word_recall": 0.896551724137931,
+        "word_f1": 0.896551724137931,
+        "cer": 0.2290249433106576
+      },
+      "fields": {
+        "vendor": false,
+        "date": true,
+        "total": true
+      },
+      "item_precision": 0.0,
+      "item_recall": 0.0,
+      "failures": [
+        "incorrect_vendor",
+        "missed_line_items"
+      ]
+    },
+    {
+      "document_id": "X51005200938",
+      "ocr": {
+        "word_precision": 0.72,
+        "word_recall": 0.6810810810810811,
+        "word_f1": 0.7000000000000001,
+        "cer": 0.1739618406285073
+      },
+      "fields": {
+        "vendor": false,
+        "date": false,
+        "total": false
+      },
+      "item_precision": 0.0,
+      "item_recall": 0.0,
+      "failures": [
+        "incorrect_vendor",
+        "incorrect_date",
+        "incorrect_total",
+        "missed_line_items"
+      ]
+    },
+    {
+      "document_id": "X51005230617",
+      "ocr": {
+        "word_precision": 0.8543046357615894,
+        "word_recall": 0.8716216216216216,
+        "word_f1": 0.862876254180602,
+        "cer": 0.20408163265306123
+      },
+      "fields": {
+        "vendor": true,
+        "date": true,
+        "total": true
+      },
+      "item_precision": 0.0,
+      "item_recall": 0.0,
+      "failures": [
+        "missed_line_items"
+      ]
+    }
+  ]
+}

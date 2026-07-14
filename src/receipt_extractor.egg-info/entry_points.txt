@@ -1,0 +1,2 @@
+[console_scripts]
+receipt-extractor = receipt_extractor.cli:main
